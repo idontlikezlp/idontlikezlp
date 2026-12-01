@@ -12,22 +12,22 @@
 
 <div align="center">
  
-$\color{#FFD6AD}★$ $\textcolor{#FF8300}{\text{Hello i'm ZLP or Zlp}}$
+$\color{#FFD6AD}★$ $\textcolor{#FF8300}{\text{ℌ𝔢𝔩𝔩𝔬 𝔦'𝔪 𝖅𝕷𝕻 𝔬𝔯 𝖅𝖑𝖕}}$
 
-$\color{#FFD6AD}★$ $\textcolor{#FF8300}{\text{i'm playing Roblox and pony town game!}}$
+$\color{#FFD6AD}★$ $\textcolor{#FF8300}{\text{𝔦'𝔪 𝔭𝔩𝔞𝔶𝔦𝔫𝔤 𝕽𝖔𝖇𝖑𝖔𝖝 𝔞𝔫𝔡 𝕻𝖔𝖓𝖞 𝖙𝖔𝖜𝖓 𝔤𝔞𝔪𝔢!}}$
 
-$\color{#FFD6AD}★$ $\textcolor{#FF8300}{\text{it's really hard to write English I only write a little}}$
+$\color{#FFD6AD}★$ $\textcolor{#FF8300}{\text{𝔦𝔱'𝔰 𝔯𝔢𝔞𝔩𝔩𝔶 𝔥𝔞𝔯𝔡 𝔱𝔬 𝔴𝔯𝔦𝔱𝔢 𝔈𝔫𝔤𝔩𝔦𝔰𝔥 ℑ 𝔬𝔫𝔩𝔶 𝔴𝔯𝔦𝔱𝔢 𝔞 𝔩𝔦𝔱𝔱𝔩𝔢}}$
 
-$\color{#FFD6AD}★$ $\textcolor{#FF8300}{\text{i'm from Malaysia. i'm good with my friend}}$
+$\color{#FFD6AD}★$ $\textcolor{#FF8300}{\text{𝔦'𝔪 𝔣𝔯𝔬𝔪 𝕸𝖆𝖑𝖆𝖞𝖘𝖎𝖆. 𝔦'𝔪 𝔤𝔬𝔬𝔡 𝔴𝔦𝔱𝔥 𝔪𝔶 𝖋𝖗𝖎𝖊𝖓𝖉}}$
 
-$\color{#FFD6AD}★$ $\textcolor{#FF8300}{\text{my yumeshipper mannequin Mark}}$
+$\color{#FFD6AD}★$ $\textcolor{#FF8300}{\text{𝔪𝔶 𝖞𝖚𝖒𝖊𝖘𝖍𝖎𝖕 𝖒𝖆𝖓𝖓𝖊𝖖𝖚𝖎𝖓 𝕸𝖆𝖗𝖐}}$
 
 <img width="214" height="200" alt="ddc9211bb27306a4ea973778c7620af7" src="https://github.com/user-attachments/assets/f33388de-80ec-463f-a4e3-bd7c5384cace" />
 
    <div align="center">
     
  <details>
-<summary>$\textcolor{#FF8300}{\text{TY FOR MY MANNEQUIN MARK}}$</summary> 
+<summary>$\textcolor{#FF8300}{\text{𝖙𝖞𝖘𝖒 𝖒𝖆𝖓𝖓𝖊𝖖𝖚𝖎𝖓 𝕸𝖆𝖗𝖐}}$</summary> 
 
 <img width="720" height="813" alt="Screenshot_2026-10-23-10-29-51-23" src="https://github.com/user-attachments/assets/6a34f805-9e5f-4276-ab3b-89ff81c82b5a" />
 
