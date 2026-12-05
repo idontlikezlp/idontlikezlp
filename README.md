@@ -27,7 +27,7 @@ $\textcolor{#FFD6AD}{\text{★}}$ $\textcolor{#FF8300}{\text{𝔪𝔶 𝖞𝖚�
    <div align="center">
     
  <details>
-<summary><img width="120" height="120" alt="0700" src="https://github.com/user-attachments/assets/adae50cc-ab39-4fbe-a957-c7bcc272c396" />
+<summary><img width="120" height="120" alt="0686" src="https://github.com/user-attachments/assets/11ee5e6b-de8a-4787-9351-1b5bbd4125dc" />
 </summary> 
 
 <img width="720" height="813" alt="Screenshot_2026-10-23-10-29-51-23" src="https://github.com/user-attachments/assets/6a34f805-9e5f-4276-ab3b-89ff81c82b5a" />
